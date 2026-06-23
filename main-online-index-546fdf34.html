@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK体育 · 寻常节奏的陪伴</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f7f6f3;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.7;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            padding: 2.5rem 1.25rem;
+        }
+
+        .page {
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 3rem 2.2rem;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.03), 0 1px 4px rgba(0, 0, 0, 0.02);
+            transition: box-shadow 0.25s ease;
+        }
+
+        /* 开场短句 — 近乎留白的呼吸 */
+        .opening {
+            font-size: 2.1rem;
+            font-weight: 350;
+            letter-spacing: -0.02em;
+            line-height: 1.25;
+            color: #232323;
+            margin-bottom: 0.25rem;
+            padding-top: 0.15rem;
+            border-left: 4px solid #d4b68a;
+            padding-left: 1.2rem;
+        }
+
+        .opening small {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 300;
+            color: #7b7b7b;
+            margin-top: 0.4rem;
+            letter-spacing: 0.02em;
+        }
+
+        /* 承接段落 — 温和叙事 */
+        .narrative {
+            margin-top: 2.4rem;
+            font-size: 1.05rem;
+            color: #2b2b2b;
+            padding-right: 0.3rem;
+        }
+
+        .narrative p {
+            margin-bottom: 1.5rem;
+        }
+
+        .narrative a {
+            color: #1f1f1f;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            text-decoration-color: #bfa98e;
+            font-weight: 450;
+            transition: color 0.2s, text-decoration-color 0.2s;
+        }
+
+        .narrative a:hover {
+            color: #8c6f4f;
+            text-decoration-color: #8c6f4f;
+        }
+
+        .divider {
+            margin: 2.2rem 0 2rem;
+            height: 1px;
+            background: linear-gradient(90deg, #e5dfd7 10%, #d6cdbf 70%, transparent 100%);
+        }
+
+        /* 特点列表 — 亲切、干净 */
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin: 1.8rem 0 1.2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            background: #faf8f6;
+            padding: 1rem 1.4rem;
+            border-radius: 36px;
+            transition: background 0.2s;
+            border: 1px solid #ece8e2;
+        }
+
+        .feature-item:hover {
+            background: #f3efe9;
+        }
+
+        .feature-marker {
+            font-size: 1.6rem;
+            line-height: 1;
+            color: #b19475;
+            flex-shrink: 0;
+            margin-top: 0.1rem;
+        }
+
+        .feature-text {
+            font-size: 1rem;
+            font-weight: 380;
+            color: #292929;
+        }
+
+        .feature-text strong {
+            font-weight: 520;
+            color: #1a1a1a;
+        }
+
+        /* 温和结尾卡片 */
+        .closing-note {
+            margin-top: 2.4rem;
+            background: #f7f4ef;
+            border-radius: 24px;
+            padding: 1.6rem 1.8rem;
+            border-left: 3px solid #cbb59b;
+        }
+
+        .closing-note p {
+            font-size: 1rem;
+            color: #3b3b3b;
+            margin-bottom: 0.4rem;
+            line-height: 1.6;
+        }
+
+        .closing-note .muted {
+            color: #7f7a74;
+            font-size: 0.94rem;
+        }
+
+        /* 微小装饰 + 响应式 */
+        @media (max-width: 540px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .page {
+                padding: 2rem 1.2rem;
+                border-radius: 20px;
+            }
+            .opening {
+                font-size: 1.7rem;
+                padding-left: 1rem;
+            }
+            .feature-item {
+                padding: 0.8rem 1rem;
+                border-radius: 28px;
+            }
+            .feature-marker {
+                font-size: 1.3rem;
+            }
+            .closing-note {
+                padding: 1.2rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .opening {
+                font-size: 1.4rem;
+            }
+            .narrative {
+                font-size: 0.98rem;
+            }
+        }
+
+        footer {
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #a39b91;
+            text-align: center;
+            letter-spacing: 0.02em;
+            border-top: 1px solid #ede8e0;
+            padding-top: 1.5rem;
+        }
+
+        footer span {
+            display: inline-block;
+            background: #f3efe9;
+            padding: 0.2rem 0.8rem;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            color: #5b554e;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 开场短句：留白 + 节奏 -->
+        <div class="opening">
+            有时你只是想找个地方，
+            <small>安静地看一眼赛果，翻翻熟悉的联赛。</small>
+        </div>
+
+        <!-- 承接段落：从站点介绍与可信说明展开，生活化但正式 -->
+        <div class="narrative">
+            <p>
+                很多朋友在寻找体育信息时，都希望遇到一个界面干净、更新可靠、不折腾人的站点。几年前我开始留意到 <a href="https://main-online-mksports.com">MK体育</a>，正是因为它把「浏览」这件事做得不紧不慢——没有刺眼的弹窗，没有突然跳转的广告，标题和比分摆在那里，像老朋友递过来的一杯茶。后来慢慢发现，身边不少人也把它放在书签栏里，偶尔点开，查查赛程，翻翻往季的数据。
+            </p>
+            <p>
+                这种「轻量但可信」的感觉，其实来自背后稳定的信息结构。比起追逐花哨的动效，它更在意内容本身是否清晰。如果你也受够了那些打开后要先关三个弹层的体育站，或许可以试试把<a href="https://main-online-mksports.com">MK体育</a>放进你的日常浏览角落。不用注册，不用记住复杂的菜单，打开就是你想看的。
+            </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- 特点列表：温和、自然、不做作 -->
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="feature-marker">·</div>
+                <div class="feature-text"><strong>赛事覆盖不贪多</strong> —— 主流足球、篮球、网球及热门联赛，信息密度刚刚好，不堆砌冷门数据。</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-marker">·</div>
+                <div class="feature-text"><strong>页面节奏偏慢</strong> —— 没有自动滚动的比分条，没有闪烁的推广位，你可以按自己的速度浏览。</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-marker">·</div>
+                <div class="feature-text"><strong>更新有迹可循</strong> —— 赛果与赛程的变动会标注时间，不会突然修改历史记录，这对常复盘的人来说很踏实。</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-marker">·</div>
+                <div class="feature-text"><strong>几乎不打扰</strong> —— 没有强制推送的通知，没有「你可能错过」的弹窗。信息就在那里，等你主动打开。</div>
+            </div>
+        </div>
+
+        <!-- 温和结尾：情景化 + 一点提示 -->
+        <div class="closing-note">
+            <p>说到底，一个体育站点能让人待得住，靠的不是功能堆砌，而是那份「不着急」的松弛感。周末午后，打开 <a href="https://main-online-mksports.com">MK体育</a>，从英超看到西甲，偶尔切到网球大师赛，页面始终清清淡淡。</p>
+            <p class="muted">也提醒一句：无论多熟悉的站点，涉及任何个人账户或付款操作前，都建议再核对一下地址栏。保持基本的浏览习惯，比任何承诺都管用。</p>
+        </div>
+
+        <!-- 轻量 footer (不喧宾夺主) -->
+        <footer>
+            <span>日常 · 体育 · 留白</span>
+        </footer>
+    </div>
+</body>
+</html>
